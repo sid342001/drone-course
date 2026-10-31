@@ -36,6 +36,7 @@ data/
 
 # ---------- Books / papers (copyrighted, never commit) ----------
 *.pdf
+!Drone_Course_Daily_Reference.pdf
 
 # ---------- Gazebo / PX4 ----------
 sim/**/*.log
@@ -47,3 +48,6 @@ sim/**/*.log
 *.swp
 *~
 .DS_Store
+
+# ---------- PDF build intermediate ----------
+tools/_reference.html
