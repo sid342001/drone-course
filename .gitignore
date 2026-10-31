@@ -1,0 +1,49 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---------- ROS 2 / colcon ----------
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+build/
+install/
+log/
+# px4_msgs is cloned from upstream on Day 24, not tracked here
+ros2_ws/src/px4_msgs/
+
+# ---------- Recordings, logs, datasets (large, regenerate) ----------
+bags/
+*.db3
+*.mcap
+*.ulg
+*.bag
+datasets/
+data/
+*.mp4
+*.avi
+*.gif
+
+# ---------- Books / papers (copyrighted, never commit) ----------
+*.pdf
+
+# ---------- Gazebo / PX4 ----------
+sim/**/*.log
+.gz/
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
